@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TravelHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Welcome to TravelHub</h1>
+    <p>Your smart travel and transport app</p>
+
+    <button>Find a Ride</button>
+    <button>Book a Trip</button>
+
+</body>
+</html>
